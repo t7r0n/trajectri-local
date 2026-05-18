@@ -4,7 +4,18 @@ Trajectri Local is an offline, synthetic rheumatoid-arthritis response-trajector
 
 The project is not a medical device, not clinical decision support, and not trained on real patient data. All fixtures are deterministic synthetic data for engineering demonstration only.
 
-## Quick Start
+## Engineering target
+
+Local synthetic longitudinal response-trajectory model for rheumatoid arthritis treatment support demos.
+
+## How it works
+
+- Models the `trajectri-local` workflow with deterministic fixtures and seeded failure cases.
+- Turns the core claim in `Trajectri Local` into explicit gates that can fail a local run.
+- Stores enough `Trajectri Local` evidence for a reviewer to inspect the decision path.
+- Keeps `trajectri-local` offline, reproducible, and independent of hosted services.
+
+## Run the system
 
 ```bash
 uv sync
@@ -15,22 +26,11 @@ uv run trajectri-local verify
 uv run trajectri-local dashboard
 ```
 
-Local API:
-
 ```bash
 uv run trajectri-local serve --port 8810
 ```
 
-## What It Builds
-
-- Synthetic NETWORK-style RA cohort with 504 patients and longitudinal visits
-- Discrete-time response hazard model with drug-class submodels
-- Calibration report with C-index, Brier score, ICI, and baseline comparison
-- Nearest-cohort retrieval over molecular and clinical trajectory features
-- ChatRWD-style JSON tool schema and local FastAPI endpoint
-- DuckDB run store, static dashboard, benchmark, and demo-pack export
-
-## Outputs
+## Evidence to inspect
 
 - `runs/latest/trajectri.duckdb`
 - `outputs/model_metrics.json`
@@ -38,3 +38,15 @@ uv run trajectri-local serve --port 8810
 - `outputs/tool_schema.json`
 - `outputs/dashboard.html`
 - `outputs/demo_pack/`
+
+## Validation
+
+```bash
+uv run ruff check .
+uv run pytest -q
+uv run trajectri-local verify
+```
+
+## Data boundary
+
+`Trajectri Local` checks in synthetic fixtures only. Runtime state, dashboards, caches, virtual environments, and generated packs stay out of git.
