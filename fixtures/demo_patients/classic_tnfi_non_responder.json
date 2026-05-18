@@ -1,0 +1,30 @@
+{
+  "patient_id": "demo-tnfi-nonresponder",
+  "prism_score": 14.2,
+  "anti_ccp_positive": true,
+  "drug_class": "TNFi",
+  "prior_tnfi_exposed": false,
+  "visits": [
+    {
+      "week": 0,
+      "tender_joint_count": 14,
+      "swollen_joint_count": 10,
+      "crp": 22.0,
+      "esr": 44.0
+    },
+    {
+      "week": 12,
+      "tender_joint_count": 12,
+      "swollen_joint_count": 9,
+      "crp": 19.0,
+      "esr": 41.0
+    },
+    {
+      "week": 24,
+      "tender_joint_count": 13,
+      "swollen_joint_count": 9,
+      "crp": 18.5,
+      "esr": 39.5
+    }
+  ]
+}

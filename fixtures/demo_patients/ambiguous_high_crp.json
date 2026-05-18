@@ -1,0 +1,30 @@
+{
+  "patient_id": "demo-ambiguous-high-crp",
+  "prism_score": 9.1,
+  "anti_ccp_positive": true,
+  "drug_class": "TNFi",
+  "prior_tnfi_exposed": false,
+  "visits": [
+    {
+      "week": 0,
+      "tender_joint_count": 10,
+      "swollen_joint_count": 8,
+      "crp": 38.0,
+      "esr": 70.0
+    },
+    {
+      "week": 12,
+      "tender_joint_count": 8,
+      "swollen_joint_count": 6,
+      "crp": 30.0,
+      "esr": 55.0
+    },
+    {
+      "week": 24,
+      "tender_joint_count": 7,
+      "swollen_joint_count": 5,
+      "crp": 25.0,
+      "esr": 45.0
+    }
+  ]
+}

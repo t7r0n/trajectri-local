@@ -1,0 +1,30 @@
+{
+  "patient_id": "demo-class-cycler",
+  "prism_score": 10.4,
+  "anti_ccp_positive": false,
+  "drug_class": "T-cell inhibitor",
+  "prior_tnfi_exposed": true,
+  "visits": [
+    {
+      "week": 0,
+      "tender_joint_count": 16,
+      "swollen_joint_count": 12,
+      "crp": 31.0,
+      "esr": 65.0
+    },
+    {
+      "week": 12,
+      "tender_joint_count": 14,
+      "swollen_joint_count": 10,
+      "crp": 26.5,
+      "esr": 59.0
+    },
+    {
+      "week": 24,
+      "tender_joint_count": 10,
+      "swollen_joint_count": 7,
+      "crp": 18.0,
+      "esr": 42.0
+    }
+  ]
+}

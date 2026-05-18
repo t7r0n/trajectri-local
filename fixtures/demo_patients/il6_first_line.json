@@ -1,0 +1,30 @@
+{
+  "patient_id": "demo-il6-first-line",
+  "prism_score": 6.1,
+  "anti_ccp_positive": false,
+  "drug_class": "IL-6 inhibitor",
+  "prior_tnfi_exposed": false,
+  "visits": [
+    {
+      "week": 0,
+      "tender_joint_count": 12,
+      "swollen_joint_count": 8,
+      "crp": 28.0,
+      "esr": 46.0
+    },
+    {
+      "week": 12,
+      "tender_joint_count": 6,
+      "swollen_joint_count": 4,
+      "crp": 10.0,
+      "esr": 21.0
+    },
+    {
+      "week": 24,
+      "tender_joint_count": 3,
+      "swollen_joint_count": 2,
+      "crp": 3.8,
+      "esr": 12.0
+    }
+  ]
+}
